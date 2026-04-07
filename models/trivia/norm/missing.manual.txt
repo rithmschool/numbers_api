@@ -8,7 +8,7 @@
 			{
 				"manual": true,
 				"self": false,
-				"text": "the coldest possible temperature old the Kelvin scale"
+				"text": "the coldest possible temperature on the Kelvin scale"
 			}
    ],
 
